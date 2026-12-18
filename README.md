@@ -28,8 +28,8 @@ Python • TensorRT/Triton • Kubernetes • Docker (distroless) • ClearML �
 - Repositories (public, owner, non-fork): [32](https://github.com/gulldan?tab=repositories)
 - Stars (across owned public repos): [5](https://github.com/gulldan?tab=stars)
 - Followers: 12
-- Contributions (last 30 days): 1150
+- Contributions (last 30 days): 1112
 - PRs / Issues / Reviews (last 30 days): 35 / 6 / 0
 - Top languages in owned repos: Jupyter Notebook (28%), HTML (27%), Go (16%), Python (14%), TypeScript (6%)
-- Updated (UTC): 2026-12-17
+- Updated (UTC): 2026-12-18
 <!--END_SECTION:github-metrics-->
