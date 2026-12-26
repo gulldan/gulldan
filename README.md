@@ -2,6 +2,8 @@
 
 ## Maksim Kleshchenok
 
+**Principal/IC/AI MLE & MLOps Architect**
+
 I've been working on ML systems since 2019. I build the services around models, run them on Kubernetes and spend a fair amount of time speeding up inference on NVIDIA GPUs.
 
 Lately I've been using Codex and Claude Code for almost everything, including an Android dictation app and a tool that lets an agent profile its own GPU code.
@@ -19,7 +21,9 @@ Lately I've been using Codex and Claude Code for almost everything, including an
 
 I've also contributed to [Sudachi.rs](https://github.com/WorksApplications/sudachi.rs/pull/348) and the [Agent2Agent Rust SDK](https://github.com/a2aproject/a2a-rs/pull/508).
 
-### Team projects · KvadricepsAI
+### Team projects
+
+I built these projects with my hackathon team, **KvadricepsAI**.
 
 - **Video localization** — speech recognition, translation and dubbing. GPM AdTech 2024, **1st**.
 - [Low-Poly 3D Generator](https://github.com/gulldan/gamedevai2025) — a prompt or a photo to a textured 3D model. GameDevAI 2025, **1st**. [Video](https://github.com/gulldan/gamedevai2025/blob/master/demo/2_image_promt.mp4)
