@@ -167,14 +167,13 @@ def render_metrics_lines(metrics: dict[str, object]) -> list[str]:
     profile_url = str(metrics["profile_url"])
     login = str(metrics["login"])
     repo_url = f"{profile_url}?tab=repositories"
-    stars_url = f"{profile_url}?tab=stars"
     updated_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     top_langs = format_languages(metrics["language_sizes"])
 
     return [
         f"- Profile: [{login}]({profile_url})",
         f"- Repositories (public, owner, non-fork): [{metrics['repos_total']}]({repo_url})",
-        f"- Stars (across owned public repos): [{metrics['stars_total']}]({stars_url})",
+        f"- Stars (across owned public repos): {metrics['stars_total']}",
         f"- Followers: {metrics['followers']}",
         f"- Contributions (last 30 days): {metrics['commits_30d']}",
         (
