@@ -51,10 +51,10 @@ Python · Go · Rust · C++ · PyTorch · TensorRT · Triton · Kubernetes · Do
 - Repositories (public, owner, non-fork): [32](https://github.com/gulldan?tab=repositories)
 - Stars (across owned public repos): 5
 - Followers: 12
-- Contributions (last 30 days): 1778
-- PRs / Issues / Reviews (last 30 days): 79 / 18 / 0
-- Top languages in owned repos: Jupyter Notebook (28%), HTML (27%), Go (16%), Python (14%), TypeScript (6%)
-- Updated (UTC): 2026-12-30
+- Contributions (last 30 days): 1935
+- PRs / Issues / Reviews (last 30 days): 120 / 26 / 0
+- Top languages in owned repos: Jupyter Notebook (27%), HTML (27%), Go (15%), Python (14%), TypeScript (6%)
+- Updated (UTC): 2026-12-31
 <!--END_SECTION:github-metrics-->
 
 
