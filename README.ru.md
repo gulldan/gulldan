@@ -19,7 +19,7 @@
 - [morfeusz-rs](https://github.com/gulldan/morfeusz-rs) — порт польского морфологического анализатора Morfeusz на Rust.
 - [SonicWave](https://github.com/gulldan/subsonic-player) — плеер для своей музыкальной библиотеки на Navidrome или Subsonic.
 
-Ещё участвую в разработке [Sudachi.rs](https://github.com/WorksApplications/sudachi.rs/pull/348) и [Agent2Agent Rust SDK](https://github.com/a2aproject/a2a-rs/pull/508).
+Open source — моё хобби: контрибьючу во многие проекты, например в [Sudachi.rs](https://github.com/WorksApplications/sudachi.rs/pull/348) и [Agent2Agent Rust SDK](https://github.com/a2aproject/a2a-rs/pull/508).
 
 ### Командные проекты
 

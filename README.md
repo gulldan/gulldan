@@ -19,7 +19,7 @@ Lately I've been using Codex and Claude Code for almost everything, including an
 - [morfeusz-rs](https://github.com/gulldan/morfeusz-rs) — a Rust port of Morfeusz for Polish morphology.
 - [SonicWave](https://github.com/gulldan/subsonic-player) — a music player for my own Navidrome or Subsonic library.
 
-I've also contributed to [Sudachi.rs](https://github.com/WorksApplications/sudachi.rs/pull/348) and the [Agent2Agent Rust SDK](https://github.com/a2aproject/a2a-rs/pull/508).
+Open source is my hobby, and I contribute to many projects, including [Sudachi.rs](https://github.com/WorksApplications/sudachi.rs/pull/348) and the [Agent2Agent Rust SDK](https://github.com/a2aproject/a2a-rs/pull/508).
 
 ### Team projects
 
